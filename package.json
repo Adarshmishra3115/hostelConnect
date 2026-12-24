@@ -1,0 +1,17 @@
+{
+  "name": "hostelconnect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline LAN-based hostel communication and file-sharing application",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend",
+    "migrate": "npm run migrate --prefix backend",
+    "migrate:undo": "npm run migrate:undo --prefix backend",
+    "create-admin": "npm run create-admin --prefix backend",
+    "test": "npm test --prefix backend"
+  }
+}

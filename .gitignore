@@ -1,0 +1,10 @@
+node_modules/
+frontend/dist/
+backend/coverage/
+.env
+storage/uploads/*/*
+!storage/uploads/*/.gitkeep
+storage/settings.json
+*.log
+.DS_Store
+Thumbs.db
